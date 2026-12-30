@@ -808,7 +808,7 @@
                         <button class="tab" onclick="showTab('conceptos-tabs','sub-covalente',this)">🧪 Enlace Covalente</button>
                         <button class="tab" onclick="showTab('conceptos-tabs','sub-polaridad',this)">⚖️ Polaridad</button>
                         <button class="tab" onclick="showTab('conceptos-tabs','sub-comparacion',this)">🆚 Iónico vs Covalente</button>
-                        <button class="tab" onclick="showTab('conceptos-tabs','sub-taller',this)">📝 Guía Taller 3</button>
+                        <button class="tab" onclick="showTab('conceptos-tabs','sub-taller',this)">📝 Guía Taller</button>
                     </div>
 
                     <!-- Enlace Químico -->
@@ -947,7 +947,7 @@
                             </table>
                         </div>
                         <div class="bio-box">
-                            <strong>En biomoléculas del Taller 3:</strong> En moléculas como la <strong>glucosa</strong>, <strong>tirosina</strong>, <strong>cisteína</strong> y <strong>vitamina B₃</strong>, los enlaces C–C y C–H son apolares, mientras que los enlaces O–H, N–H, C–O, C=O y C–N son polares.
+                            <strong>En biomoléculas del Taller:</strong> En moléculas como la <strong>glucosa</strong>, <strong>tirosina</strong>, <strong>cisteína</strong> y <strong>vitamina B₃</strong>, los enlaces C–C y C–H son apolares, mientras que los enlaces O–H, N–H, C–O, C=O y C–N son polares.
                         </div>
                     </div>
 
@@ -973,7 +973,7 @@
                     <!-- Guía Taller -->
                     <div id="sub-taller" class="tab-content">
                         <h3>📝 Tips para el Taller</h3>
-                        <p>El <strong>Taller 3</strong> abarca dos temas complementarios: <em>Clases de compuestos y mol</em> (Clase anterior) y <em>Enlace químico</em> (Clase 4). Aquí tienes el resumen de enfoque:</p>
+                        <p>Aquí tienes el resumen de enfoque:</p>
                         <div class="problem-box">
                             <strong>Enlace químico</strong>
                             <ul>
@@ -1108,7 +1108,7 @@
                     <div id="calc-electronegatividad" class="tab-content active">
                         <div class="calculator">
                             <div class="calc-title">⚡ Diferencia de Electronegatividad (ΔEN)</div>
-                            <p>Selecciona dos elementos para calcular la ΔEN (valores del Taller 3) y predecir el tipo de enlace.</p>
+                            <p>Selecciona dos elementos para calcular la ΔEN (valores del Taller) y predecir el tipo de enlace.</p>
                             <div class="calc-input-group">
                                 <label>Elemento 1:</label>
                                 <select id="en-elem1">
@@ -1381,7 +1381,7 @@
             <div class="card">
                 <h2>🎯 Quiz Interactivo de Autoevaluación</h2>
                 <div class="tip-box">
-                    <strong>Cómo funciona:</strong> Se seleccionan <strong>10 preguntas al azar</strong> de una base de <strong>52 preguntas</strong> (basadas en la Clase 4 y el Taller 3). Si eliges una opción incorrecta, el sistema <strong>no te dará la respuesta</strong>: te ofrecerá una <strong>pista de orientación</strong> para que analices el concepto y lo intentes de nuevo.
+                    <strong>Cómo funciona:</strong> Se seleccionan <strong>10 preguntas al azar</strong> de una base de <strong>52 preguntas</strong>. Si eliges una opción incorrecta, el sistema <strong>no te dará la respuesta</strong>: te ofrecerá una <strong>pista de orientación</strong> para que analices el concepto y lo intentes de nuevo.
                 </div>
                 <div id="quiz-container"></div>
                 <div style="text-align:center;margin-top:2rem;">
@@ -1531,7 +1531,7 @@
             res.classList.add('show');
         }
 
-        // ===== BASE DE DATOS DE 52 PREGUNTAS (CLASE 4 + TALLER 3) =====
+        // ===== BASE DE DATOS DE 52 PREGUNTAS =====
         // Cada pregunta incluye una 'pista' de orientación que NO revela la respuesta correcta.
         const preguntasBase = [
             { tema: 'Fundamentos', pregunta: '¿Por qué los átomos forman enlaces químicos?', opciones: ['Para alcanzar mayor estabilidad y menor energía', 'Para aumentar su número de protones', 'Para perder estabilidad y ganar energía', 'Para eliminar sus electrones internos'], correcta: 0, pista: 'Piensa en el principio físico: en la naturaleza, ¿los sistemas tienden a un estado de menor o mayor energía?' },
@@ -1554,19 +1554,19 @@
             { tema: 'Enlace Iónico', pregunta: 'Un ion tiene 35 protones y 36 electrones. ¿Cómo se clasifica?', opciones: ['Anión con carga -1', 'Catión con carga +1', 'Anión con carga -2', 'Catión con carga +2'], correcta: 0, pista: 'Hay un electrón más que protones; recuerda el nombre de los iones negativos.' },
             { tema: 'Enlace Iónico', pregunta: '¿Cuál de los siguientes es un catión poliatómico?', opciones: ['NH₄⁺ (amonio)', 'Na⁺ (sodio)', 'NO₃⁻ (nitrato)', 'SO₄²⁻ (sulfato)'], correcta: 0, pista: 'Busca un ion que tenga MÁS de un átomo (poliatómico) y carga POSITIVA (catión).' },
             { tema: 'Enlace Iónico', pregunta: '¿Cuál de los siguientes es un anión poliatómico?', opciones: ['SO₄²⁻ (sulfato)', 'Cl⁻ (cloruro)', 'NH₄⁺ (amonio)', 'Ca²⁺ (calcio)'], correcta: 0, pista: 'Busca un grupo de varios átomos unidos que en conjunto tenga carga NEGATIVA.' },
-            { tema: 'Taller 3', pregunta: '¿Cuál es la fórmula correcta del compuesto iónico formado por Mg²⁺ y PO₄³⁻?', opciones: ['Mg₃(PO₄)₂', 'Mg₂(PO₄)₃', 'MgPO₄', 'Mg₃PO₄'], correcta: 0, pista: 'Para que la carga total sea cero, cruza los valores numéricos de las cargas como subíndices.' },
-            { tema: 'Taller 3', pregunta: '¿Cuál es la fórmula del compuesto formado entre Li⁺ y N³⁻?', opciones: ['Li₃N', 'LiN₃', 'Li₂N₃', 'LiN'], correcta: 0, pista: '¿Cuántos iones de carga +1 necesitas para neutralizar una carga de -3?' },
-            { tema: 'Taller 3', pregunta: '¿Cuántos electrones se transfieren en total al formar una unidad fórmula de CaO (Ca²⁺ O²⁻)?', opciones: ['2 electrones', '1 electrón', '4 electrones', '6 electrones'], correcta: 0, pista: 'Observa cuántos electrones pierde el átomo de calcio (grupo IIA) para quedar con carga +2.' },
-            { tema: 'Taller 3', pregunta: '¿Qué fórmula resulta de combinar Ba²⁺ y F⁻?', opciones: ['BaF₂', 'Ba₂F', 'BaF', 'BaF₃'], correcta: 0, pista: 'El bario pierde 2 electrones y cada flúor solo puede aceptar 1 electrón.' },
-            { tema: 'Taller 3', pregunta: '¿Qué fórmula resulta de combinar Rb⁺ (IA) y Se²⁻ (VIA)?', opciones: ['Rb₂Se', 'RbSe₂', 'RbSe', 'Rb₃Se'], correcta: 0, pista: 'El selenio necesita 2 electrones para completar su octeto y cada rubidio aporta solo 1.' },
+            { tema: 'Taller', pregunta: '¿Cuál es la fórmula correcta del compuesto iónico formado por Mg²⁺ y PO₄³⁻?', opciones: ['Mg₃(PO₄)₂', 'Mg₂(PO₄)₃', 'MgPO₄', 'Mg₃PO₄'], correcta: 0, pista: 'Para que la carga total sea cero, cruza los valores numéricos de las cargas como subíndices.' },
+            { tema: 'Taller', pregunta: '¿Cuál es la fórmula del compuesto formado entre Li⁺ y N³⁻?', opciones: ['Li₃N', 'LiN₃', 'Li₂N₃', 'LiN'], correcta: 0, pista: '¿Cuántos iones de carga +1 necesitas para neutralizar una carga de -3?' },
+            { tema: 'Taller', pregunta: '¿Cuántos electrones se transfieren en total al formar una unidad fórmula de CaO (Ca²⁺ O²⁻)?', opciones: ['2 electrones', '1 electrón', '4 electrones', '6 electrones'], correcta: 0, pista: 'Observa cuántos electrones pierde el átomo de calcio (grupo IIA) para quedar con carga +2.' },
+            { tema: 'Taller', pregunta: '¿Qué fórmula resulta de combinar Ba²⁺ y F⁻?', opciones: ['BaF₂', 'Ba₂F', 'BaF', 'BaF₃'], correcta: 0, pista: 'El bario pierde 2 electrones y cada flúor solo puede aceptar 1 electrón.' },
+            { tema: 'Taller', pregunta: '¿Qué fórmula resulta de combinar Rb⁺ (IA) y Se²⁻ (VIA)?', opciones: ['Rb₂Se', 'RbSe₂', 'RbSe', 'Rb₃Se'], correcta: 0, pista: 'El selenio necesita 2 electrones para completar su octeto y cada rubidio aporta solo 1.' },
             { tema: 'Enlace Iónico', pregunta: 'En un enlace iónico típico, ¿cómo es la diferencia de electronegatividad (ΔEN)?', opciones: ['Mayor o igual a 1.7', 'Igual a 0', 'Entre 0.1 y 0.4', 'Menor a 1.0'], correcta: 0, pista: 'Para que ocurra transferencia completa de electrones se requiere una diferencia muy grande de EN.' },
             { tema: 'Enlace Iónico', pregunta: '¿Cuál de los siguientes compuestos es puramente molecular (NO iónico)?', opciones: ['CO₂', 'NaCl', 'CaF₂', 'KBr'], correcta: 0, pista: 'Identifica cuál está formado únicamente por dos elementos no metálicos.' },
             { tema: 'Enlace Covalente', pregunta: '¿Qué ocurre en un enlace covalente?', opciones: ['Se comparten pares de electrones entre no metales', 'Un metal transfiere electrones a un no metal', 'Se forma una red de cationes en un mar de electrones', 'No intervienen electrones de valencia'], correcta: 0, pista: 'Los no metales tienen altas electronegatividades; ninguno cede fácilmente sus electrones.' },
             { tema: 'Enlace Covalente', pregunta: '¿Cómo se llaman los electrones de valencia que NO participan en la formación de un enlace covalente?', opciones: ['Pares libres (no enlazantes)', 'Pares enlazantes', 'Electrones internos', 'Cationes'], correcta: 0, pista: 'Se les llama así porque permanecen "libres" o exclusivos de un solo átomo.' },
             { tema: 'Enlace Covalente', pregunta: '¿Qué caracteriza a un enlace covalente normal?', opciones: ['Ambos átomos aportan electrones al par compartido', 'Un solo átomo aporta ambos electrones', 'Se transfieren electrones completamente', 'Solo ocurre en gases nobles'], correcta: 0, pista: 'Contrasta el enlace normal con el coordinado o dativo.' },
             { tema: 'Enlace Covalente', pregunta: '¿Qué caracteriza a un enlace covalente coordinado (dativo)?', opciones: ['Un solo átomo aporta el par completo de electrones', 'Cada átomo aporta un electrón', 'Se transfieren 2 electrones de un metal', 'Solo ocurre en enlaces triples'], correcta: 0, pista: 'Recuerda la nemotecnia: "Dativo: uno da todo".' },
-            { tema: 'Taller 3', pregunta: 'En el ion amonio (NH₄⁺), ¿cómo se forma el cuarto enlace entre el NH₃ y el H⁺?', opciones: ['Covalente coordinado (dativo) aportado por el N', 'Enlace iónico', 'Enlace doble', 'Enlace metálico'], correcta: 0, pista: 'El H⁺ no tiene electrones, así que el nitrógeno debe aportar el par completo.' },
-            { tema: 'Taller 3', pregunta: 'En el ácido fosfórico (H₃PO₄), el enlace P→O donde el fósforo aporta ambos electrones es:', opciones: ['Covalente coordinado (dativo)', 'Enlace iónico', 'Enlace triple', 'Enlace apolar'], correcta: 0, pista: '¿Cuántos átomos aportan electrones a ese par compartido?' },
+            { tema: 'Taller', pregunta: 'En el ion amonio (NH₄⁺), ¿cómo se forma el cuarto enlace entre el NH₃ y el H⁺?', opciones: ['Covalente coordinado (dativo) aportado por el N', 'Enlace iónico', 'Enlace doble', 'Enlace metálico'], correcta: 0, pista: 'El H⁺ no tiene electrones, así que el nitrógeno debe aportar el par completo.' },
+            { tema: 'Taller', pregunta: 'En el ácido fosfórico (H₃PO₄), el enlace P→O donde el fósforo aporta ambos electrones es:', opciones: ['Covalente coordinado (dativo)', 'Enlace iónico', 'Enlace triple', 'Enlace apolar'], correcta: 0, pista: '¿Cuántos átomos aportan electrones a ese par compartido?' },
             { tema: 'Multiplicidad', pregunta: '¿Cuántos pares de electrones se comparten en un enlace covalente simple (ej. NCl₃)?', opciones: ['1 par (2 electrones)', '2 pares (4 electrones)', '3 pares (6 electrones)', '4 pares (8 electrones)'], correcta: 0, pista: 'Cada línea sencilla en una estructura de Lewis equivale a un solo par.' },
             { tema: 'Multiplicidad', pregunta: '¿Qué tipo de enlace une a los dos átomos en la molécula de oxígeno (O₂)?', opciones: ['Covalente doble', 'Covalente simple', 'Covalente triple', 'Enlace iónico'], correcta: 0, pista: 'Cada oxígeno tiene 6e⁻ de valencia y le faltan 2e⁻ para llegar al octeto.' },
             { tema: 'Multiplicidad', pregunta: '¿Qué tipo de enlace une a los dos átomos en la molécula de nitrógeno (N₂)?', opciones: ['Covalente triple', 'Covalente doble', 'Covalente simple', 'Enlace dativo'], correcta: 0, pista: 'Cada nitrógeno tiene 5e⁻ y necesita compartir 3 pares para alcanzar 8e⁻.' },
@@ -1578,12 +1578,12 @@
             { tema: 'Polaridad', pregunta: '¿Cuál de los siguientes enlaces se clasifica como covalente apolar?', opciones: ['C–H', 'O–H', 'H–F', 'H–Cl'], correcta: 0, pista: 'Calcula la resta de EN: C(2.55) − H(2.20) = 0.35. Compáralo con 0.4.' },
             { tema: 'Polaridad', pregunta: '¿Qué tipo de enlace es el O–H presente en el agua (H₂O) y en los grupos -OH de la glucosa?', opciones: ['Covalente polar', 'Covalente apolar', 'Iónico', 'Metálico'], correcta: 0, pista: 'O(3.44) − H(2.20) = 1.24. ¿En qué rango de ΔEN cae este valor?' },
             { tema: 'Polaridad', pregunta: '¿Qué tipo de enlace es el Na–Cl (EN Na=0.93, Cl=3.16)?', opciones: ['Iónico', 'Covalente polar', 'Covalente apolar', 'Metálico'], correcta: 0, pista: 'Resta 3.16 − 0.93 y compara el resultado con 1.7.' },
-            { tema: 'Taller 3', pregunta: 'En la molécula de glucosa (C₆H₁₂O₆), los enlaces C–C son:', opciones: ['Covalentes apolares', 'Covalentes polares', 'Iónicos', 'Coordinados'], correcta: 0, pista: 'Son dos átomos exactamente iguales; ¿cuánto vale su ΔEN?' },
-            { tema: 'Taller 3', pregunta: '¿Cuál de los siguientes compuestos del Taller 3 es ternario y presenta tanto enlace iónico como covalente?', opciones: ['KNO₃', 'KCl', 'SO₃', 'P₂O₅'], correcta: 0, pista: 'Busca una sal que tenga un metal y un anión poliatómico (no metal + oxígeno).' },
-            { tema: 'Taller 3', pregunta: '¿Cuál de las siguientes sustancias indicadas en el Taller 3 presenta enlace iónico?', opciones: ['K₂SO₄', 'CS₂', 'NH₃', 'H₂S'], correcta: 0, pista: 'Recuerda: el enlace iónico requiere presencia de un metal (como K) unido a un no metal o anión.' },
-            { tema: 'Taller 3', pregunta: 'En el compuesto NH₄Br, ¿qué tipo de unión existe entre el ion NH₄⁺ y el ion Br⁻?', opciones: ['Enlace iónico', 'Enlace covalente triple', 'Enlace metálico', 'Enlace apolar'], correcta: 0, pista: 'Aunque ambos no contienen metales, se trata de un catión positivo y un anión negativo.' },
-            { tema: 'Taller 3 (Repaso)', pregunta: 'Si una sustancia es iónica (como el NaCl), 1 mol equivale a:', opciones: ['6.022 × 10²³ unidades fórmula', '6.022 × 10²³ moléculas', '18 uma', '1 gramo exacto'], correcta: 0, pista: 'Revisa el nombre correcto de la unidad mínima de los compuestos iónicos.' },
-            { tema: 'Taller 3 (Repaso)', pregunta: 'En 0.5 mol de H₃PO₄ (sustancia molecular), ¿cuántas moléculas hay?', opciones: ['3.011 × 10²³ moléculas', '6.022 × 10²³ moléculas', '1.204 × 10²⁴ moléculas', '0.5 moléculas'], correcta: 0, pista: 'Multiplica 0.5 por el número de Avogadro (6.022 × 10²³).' },
+            { tema: 'Taller', pregunta: 'En la molécula de glucosa (C₆H₁₂O₆), los enlaces C–C son:', opciones: ['Covalentes apolares', 'Covalentes polares', 'Iónicos', 'Coordinados'], correcta: 0, pista: 'Son dos átomos exactamente iguales; ¿cuánto vale su ΔEN?' },
+            { tema: 'Taller', pregunta: '¿Cuál de los siguientes compuestos del Taller es ternario y presenta tanto enlace iónico como covalente?', opciones: ['KNO₃', 'KCl', 'SO₃', 'P₂O₅'], correcta: 0, pista: 'Busca una sal que tenga un metal y un anión poliatómico (no metal + oxígeno).' },
+            { tema: 'Taller', pregunta: '¿Cuál de las siguientes sustancias indicadas en el Taller presenta enlace iónico?', opciones: ['K₂SO₄', 'CS₂', 'NH₃', 'H₂S'], correcta: 0, pista: 'Recuerda: el enlace iónico requiere presencia de un metal (como K) unido a un no metal o anión.' },
+            { tema: 'Taller', pregunta: 'En el compuesto NH₄Br, ¿qué tipo de unión existe entre el ion NH₄⁺ y el ion Br⁻?', opciones: ['Enlace iónico', 'Enlace covalente triple', 'Enlace metálico', 'Enlace apolar'], correcta: 0, pista: 'Aunque ambos no contienen metales, se trata de un catión positivo y un anión negativo.' },
+            { tema: 'Taller', pregunta: 'Si una sustancia es iónica (como el NaCl), 1 mol equivale a:', opciones: ['6.022 × 10²³ unidades fórmula', '6.022 × 10²³ moléculas', '18 uma', '1 gramo exacto'], correcta: 0, pista: 'Revisa el nombre correcto de la unidad mínima de los compuestos iónicos.' },
+            { tema: 'Taller', pregunta: 'En 0.5 mol de H₃PO₄ (sustancia molecular), ¿cuántas moléculas hay?', opciones: ['3.011 × 10²³ moléculas', '6.022 × 10²³ moléculas', '1.204 × 10²⁴ moléculas', '0.5 moléculas'], correcta: 0, pista: 'Multiplica 0.5 por el número de Avogadro (6.022 × 10²³).' },
             { tema: 'Sólidos y Enlaces', pregunta: '¿Qué tipo de enlace mantienen unidos a los átomos en el cobre nativo (Cu) o el oro nativo (Au)?', opciones: ['Enlace metálico', 'Enlace iónico', 'Enlace covalente polar', 'Enlace dativo'], correcta: 0, pista: 'Es el enlace característico de los sólidos metálicos con un "mar de electrones".' },
             { tema: 'Sólidos y Enlaces', pregunta: 'El diamante (C) y el cuarzo (SiO₂) son ejemplos de:', opciones: ['Sólidos de red covalente', 'Sólidos iónicos', 'Sólidos metálicos', 'Gases nobles'], correcta: 0, pista: 'No son metales ni sales iónicas; sus átomos forman una gran red mediante enlaces compartidos.' }
         ];
@@ -1614,7 +1614,7 @@
             if (quizIndex >= preguntasActuales.length) {
                 const total = preguntasActuales.length;
                 const pct = Math.round(primerIntentoAciertos / total * 100);
-                let msg = pct >= 80 ? '🎉 ¡Excelente dominio de la Clase 4 y Taller 3!' : (pct >= 60 ? '💪 ¡Buen trabajo! Repasa las pistas de los temas que te costaron.' : '📚 Revisa la pestaña Conceptos y vuelve a intentarlo.');
+                let msg = pct >= 80 ? '🎉 ¡Excelente dominio de la Clase 4' : (pct >= 60 ? '💪 ¡Buen trabajo! Repasa las pistas de los temas que te costaron.' : '📚 Revisa la pestaña Conceptos y vuelve a intentarlo.');
                 container.innerHTML = `
                     <div class="quiz-container" style="text-align:center;">
                         <h3 style="color:var(--eq-gold);">¡Ronda de 10 preguntas completada!</h3>
